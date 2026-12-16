@@ -1,4 +1,4 @@
-# pbo-laravel-18-event
+﻿# pbo-laravel-18-event
 # LEXEWU — Event World Update
 
 **Aplikasi Pengelolaan Event Berbasis Web Menggunakan Laravel**
@@ -325,31 +325,31 @@ Contoh penulisan gambar di README:
 
 ### Halaman Utama
 
-![Halaman Utama LEXEWU](docs/screenshots/home.png)
+![Halaman Utama LEXEWU](docs/screencshoot/home.png)
 
 ### Dashboard Peserta
 
-![Dashboard Peserta](docs/screenshots/user-dashboard.png)
+![Dashboard Peserta](docs/screencshoot/user-dashboard.png)
 
 ### Detail Event
 
-![Detail Event](docs/screenshots/event-detail.png)
+![Detail Event](docs/screencshoot/event-detail.png)
 
 ### E-Ticket dan QR Code
 
-![E-Ticket LEXEWU](docs/screenshots/e-ticket.png)
+![E-Ticket LEXEWU](docs/screencshoot/e-ticket.png)
 
 ### Dashboard Admin
 
-![Dashboard Admin](docs/screenshots/admin-dashboard.png)
+![Dashboard Admin](docs/screencshoot/admin-dashboard.png)
 
 ### QR Check-in
 
-![QR Check-in](docs/screenshots/qr-checkin.png)
+![QR Check-in](docs/screencshoot/qr-checkin.png)
 
 ### Laporan Penjualan
 
-![Laporan Penjualan](docs/screenshots/sales-report.png)
+![Laporan Penjualan](docs/screencshoot/sales-report.png)
 
 ## 8. Video YouTube Demonstrasi
 
@@ -382,3 +382,4 @@ Melalui aplikasi ini, konsep PBO diterapkan pada struktur class, pewarisan, inte
 Diharapkan project ini dapat menjadi contoh penerapan Laravel dan PBO dalam membangun aplikasi pengelolaan event yang terstruktur, terintegrasi, dan mudah dikembangkan lebih lanjut.
 
 **LEXEWU — One Platform, A Thousand Experiences.**
+

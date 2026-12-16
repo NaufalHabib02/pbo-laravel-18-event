@@ -1,31 +1,49 @@
 /vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
+/node_modules/
+/public/build
+/public/hot
+/public/storage
 
-# Laravel 4 specific
+/storage/*.key
+/storage/pail
+
+# Environment dan data rahasia
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+/auth.json
+
+# Database lokal dan pengujian
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.sqlite*
+
+# PHPUnit dan cache
+/.phpunit.cache
+/.phpunit.result.cache
+
+# Laravel
 bootstrap/compiled.php
 app/storage/
-
-# Laravel 5 & Lumen specific
-public/storage
 public/hot
-
-# Laravel 5 & Lumen specific with changed public path
 public_html/storage
 public_html/hot
 
-storage/*.key
-.env
-Homestead.yaml
-Homestead.json
-/.vagrant
-.phpunit.result.cache
-/.phpunit.cache
+# Dependency dan log
+npm-debug.log
+yarn-error.log
 
-/public/build
-/storage/pail
-.env.backup
-.env.production
+# IDE dan editor
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
 .phpactor.json
-auth.json
+
+# Virtual Machine
+Homestead.json
+Homestead.yaml
+/.vagrant
