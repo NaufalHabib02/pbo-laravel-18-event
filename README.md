@@ -335,7 +335,7 @@ Contoh penulisan gambar di README:
 
 ![Detail Event](docs/screencshoot/event-detail.png)
 
-### E-Ticket
+### E-Ticket Peserta
 
 ![E-Ticket LEXEWU](docs/screencshoot/e-ticket.png)
 
